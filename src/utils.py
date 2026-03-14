@@ -18,11 +18,11 @@ def is_tor_enabled():
 
 def is_port_active():
   sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-  resultado = sock.connect_ex(("127.0.0.1", 9050))
+  result = sock.connect_ex(("127.0.0.1", 9050))
 
   sock.close()
 
-  if resultado == 0 :
+  if result == 0 :
     return True
   else:
     return False
