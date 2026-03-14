@@ -1,5 +1,9 @@
 # WhoAmPy
 
+<p align="center"> 
+<img src="./images/menu_image.png" alt="whoampy menu">
+</p>
+
 A Python script that automates the search for IP geolocation and checks whether **Tor** is being used or not.
 
 ⭐ Feel free to give this project a star if you find it useful!
@@ -24,6 +28,10 @@ The script displays:
 * DNS server
 
 It automatically determines if your connection is going through **Tor**, simulating behavior similar to **proxychains**.
+
+<p align="center"> 
+<img src="./images/example.png" alt="ip example">
+</p>
 
 ---
 
