@@ -3,8 +3,9 @@ import utils
 import os
 
 def main():
+  print(menu.menu_art)
+  
   while True:
-    print(menu.menu_art)
     
     try:
       menu_option = int(input("\n1 - Start TOR\n2 - Track me (IP, DNS, Geolocalization)\n3 - Stop TOR\n99 - Quit program\n\nChoose an option:"))
@@ -22,9 +23,9 @@ def main():
               is_enabled = utils.is_tor_enabled()
 
               if is_enabled:
-                print("TOR has been enabled successfully")
+                print("\nTOR has been enabled successfully")
               else:
-                print("TOR is not enabled")
+                print("\nTOR is not enabled")
             except:
               print("\nUnable to start TOR")
 
@@ -42,9 +43,9 @@ def main():
               is_disabled = not utils.is_tor_enabled()
 
               if is_disabled:
-                print("TOR has been disabled successfully")
+                print("\nTOR has been disabled successfully")
               else:
-                print("TOR is not enabled")
+                print("\nTOR is not enabled")
             except:
               print("\nUnable to stop TOR")
         
